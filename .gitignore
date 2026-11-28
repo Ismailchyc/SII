@@ -1,0 +1,35 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Lab 1 - Image Classification
+lab1_image_classification/data/
+
+# Lab 2 - Augmentation
+lab2_augmentation/data/
+
+# Lab 4 - Segmentation
+lab4_segmentation/dataset/
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
